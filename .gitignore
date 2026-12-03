@@ -96,3 +96,10 @@ coverage.xml
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+
+
+# Bancos vetoriais locais do ChromaDB e artefatos binários/SQLite
+benchmark/chroma_lgpd/
+benchmark/cs300_ov30/
+benchmark/chroma.sqlite3
