@@ -1,7 +1,6 @@
 # LGPD RAG — Pipeline de Recuperação Jurídica com ChromaDB, Busca Híbrida e Avaliação RAGAS
 
-![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white) ![uv](https://img.shields.io/badge/Package%20Manager-uv-DE5FE9?logo=astral&logoColor=white) ![LangChain](https://img.shields.io/badge/Orchestration-LangChain-1C3C3C?logo=langchain&logoColor=white) ![ChromaDB](https://img.shields.io/badge/Vector%20DB-ChromaDB-FF6F00) ![Ollama](https://img.shields.io/badge/Local%20LLM-Ollama%20%7C%20gemma4%3Ae4b-111111) ![RAGAS](https://img.shields.io/badge/Evaluation-RAGAS-4B8BBE) ![BM25 + RRF](https://img.shields.io/badge/Retrieval-BM25%20%2B%20RRF-2E7D32) ![Legal Chunking](https://img.shields.io/badge/Chunking-Legal%20Structure%20\(LGPD\)-0F4C81)
-
+![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white) ![uv](https://img.shields.io/badge/Package%20Manager-uv-DE5FE9?logo=astral&logoColor=white) ![LangChain](https://img.shields.io/badge/Orchestration-LangChain-1C3C3C?logo=langchain&logoColor=white) ![ChromaDB](https://img.shields.io/badge/Vector%20DB-ChromaDB-FF6F00) ![Ollama](https://img.shields.io/badge/Local%20LLM-Ollama%20%7C%20gemma4%3Ae4b-111111) ![RAGAS](https://img.shields.io/badge/Evaluation-RAGAS-4B8BBE) ![BM25 + RRF](https://img.shields.io/badge/Retrieval-BM25%20%2B%20RRF-2E7D32) 
 ---
 > **Desenvolvido por Marcelo Lampe Zacharias**  
 > *Engenheiro de Software & Arquiteto de Sistemas | Esp. em Inteligência Artificial Aplicada (UFPR) | Mestrando em Inteligência Computacional (UTFPR)*
